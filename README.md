@@ -20,9 +20,9 @@ Provide insights to improve social media growth
 
 ## Dataset 
 
-Instagram_Analytics.dataset
+Instagram_Analytics.csv
 
-📊 Dashboard Pages
+## Dashboard Pages
 1️⃣ Overview Dashboard
 
 Shows high-level engagement metrics.
@@ -34,8 +34,6 @@ Total Likes
 Total Comments
 
 Total Shares
-
-Average Engagement Rate
 
 Engagement by Media Type
 
